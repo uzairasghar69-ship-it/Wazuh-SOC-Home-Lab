@@ -22,8 +22,7 @@ The official Wazuh installation script was downloaded and executed.
 curl -sO https://packages.wazuh.com/production/5.x/installation-assistant/wazuh-install-5.0.0.sh && sudo bash ./wazuh-install-5.0.0.sh -a -id
 
 ```
-
-The installation process deployed the Wazuh components.
+This will take around 5-10 minutes to install.
 
 ## 4. Dashboard Access
 
