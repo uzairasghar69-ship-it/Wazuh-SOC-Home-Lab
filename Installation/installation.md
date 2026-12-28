@@ -35,13 +35,23 @@ ip address show
 ```
 then copy your Ipv4 Address without the subnet.
 
-![IP](IP.png)
+![IP](Screenshots/IP.png)
 
 Type your Ubuntu IP into the website:
 
 `https://<ubuntu-vm-ip>`
 
-[![Dashboard](Dashboard.png)]
+And the following dashboard will appear:
+
+[![Dashboard](Screenshots/Login.png)]
+
+To login into the Wazuh dashboard your installation with already include a username and password at the end of the installer:
+
+![alt text](Screenshots/userpass.png)
+
+After Logging in you have succesfully loaded Wazuh!
+![alt text](Screenshots/Wazuh.png)
+
 
 ## 5. Issues Encountered 
 
