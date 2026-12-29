@@ -24,8 +24,8 @@ The objective is to gain practical experience with Security Information and Even
 | Investigate security alerts | Pending |
 
 ## Documentation
-- [Installation](Installation/configuration.md)
-- [Configuration](Configuration/installation.md)
+- [Installation](Installation/installation.md)
+- [Configuration](Configuration/configuration.md)
 - [File Integrity Monitoring]()
 - [Sysmon]()
 - [Detection and Analyzing]()
