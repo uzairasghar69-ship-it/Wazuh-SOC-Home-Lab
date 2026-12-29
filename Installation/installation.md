@@ -42,7 +42,7 @@ Type your Ubuntu IP into the website:
 
 And the following dashboard will appear:
 
-[![Dashboard](Screenshots/Login.png)]
+![Dashboard](Screenshots/Login.png)
 
 To login into the Wazuh dashboard your installation with already include a username and password at the end of the installer:
 
