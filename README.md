@@ -1,7 +1,7 @@
 # Wazuh-SOC-Home-Lab
 
 ## Overview
-This project documents my journey building a SOChome lab using Wazuh.
+This project documents my journey building a SOC home lab using Wazuh.
 
 The objective is to gain practical experience with Security Information and Event Management (SIEM), endpoint monitoring, security event analysis, and threat detection.
 
@@ -24,9 +24,11 @@ The objective is to gain practical experience with Security Information and Even
 | Investigate security alerts | Pending |
 
 ## Documentation
-- [Installation](documentation/02-installation.md)
-- [Configuration](documentation/03-configuration.md)
-- [Detection & Investigation](documentation/04-detection-and-investigation.md)
+- [Installation](Installation/configuration.md)
+- [Configuration](Configuration/installation.md)
+- [File Integrity Monitoring]()
+- [Sysmon]()
+- [Detection and Analyzing]()
 
 ## Learning Outcomes
 - Understanding SIEM architecture.
